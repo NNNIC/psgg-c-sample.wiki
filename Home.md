@@ -14,12 +14,18 @@ MinGW
 > (3) Set the document folder to "c:\hoge".<br>
 > (4) Set the source folder to "c:\hoge".<br>
 > (5) Create!<br>
-<br>
+
 
 2. Copy reference files and check if it works.<br>
 > Copy psgg-c-sample/reference/make.bat to c:\hoge<br>
 > Copy psgg-c-sample/reference/test.c to c:\hoge<br>
 > Double-click "make.bat" in c:\hoge then the batch shows "Hello!" as result of compiling and running.<br>
 >> ![i0](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/i0.png)
+
+3. Create a new state and connect.<br>
+> Create a new state and input "printf("Hello again!!"); in 'init' cell.
+>> ![i1](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/i1.png)
+>> ![i2](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/i2.png)
+
 
 
