@@ -31,7 +31,8 @@ MinGW
 > (1) Create as below.
 >> <img src="https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/b1.png" width="100%" />
 > (2) Open "implement source" and input code below.
->> <pre>
+>> 
+<pre>
 static void set_yes_or_no()
 {
 	srand((unsigned)time(NULL));
@@ -40,4 +41,5 @@ static void set_yes_or_no()
 	m_bYesNo = ((r % 2) == 0);
 }
 </pre>
-
+> (3) make.bat
+>> ![b2](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/b2.png)
