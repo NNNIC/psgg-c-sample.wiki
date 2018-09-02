@@ -27,5 +27,8 @@ MinGW
 >> ![i1](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/i1.png)
 >> ![i2](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/i2.png)
 
+4. Create a branch situation.
+> Create as below.
+>> ![b1](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/b1.png)
 
 
