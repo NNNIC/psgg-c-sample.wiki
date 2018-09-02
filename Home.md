@@ -19,6 +19,6 @@ MinGW
 > Copy psgg-c-sample/reference/make.bat to c:\hoge<br>
 > Copy psgg-c-sample/reference/test.c to c:\hoge<br>
 > Double-click "make.bat" in c:\hoge then the batch shows "Hello" as result of compiling and running.<br>
->> ![](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/0.png)
+>> ![0](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/0.png)
 
 
