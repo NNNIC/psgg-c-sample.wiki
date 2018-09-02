@@ -8,16 +8,17 @@ MinGW
 
 # How to make "m0" sample
 
-1. Execute SYN-G-GEN and Create a new state machine.
-> (1) Select C STARTER KIT.
-> (2) Set the state machine name to "TestControl".
-> (3) Set the document folder to "c:\hoge".
-> (4) Set the source folder to "c:\hoge".
-> (5) Create!
-
-2. Copy reference files and check if it works.
-> Copy psgg-c-sample/reference/make.bat to c:\hoge
-> Copy psgg-c-sample/reference/test.c to c:\hoge
-> Double-click "make.bat" in c:\hoge then the batch shows "Hello" as result of compiling and running.
+1. Execute SYN-G-GEN and Create a new state machine. <br>
+> (1) Select C STARTER KIT. <br>
+> (2) Set the state machine name to "TestControl".<br>
+> (3) Set the document folder to "c:\hoge".<br>
+> (4) Set the source folder to "c:\hoge".<br>
+> (5) Create!<br>
+<br>
+2. Copy reference files and check if it works.<br>
+> Copy psgg-c-sample/reference/make.bat to c:\hoge<br>
+> Copy psgg-c-sample/reference/test.c to c:\hoge<br>
+> Double-click "make.bat" in c:\hoge then the batch shows "Hello" as result of compiling and running.<br>
+>> ![](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/0.png)
 
 
