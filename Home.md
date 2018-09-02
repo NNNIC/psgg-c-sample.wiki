@@ -15,4 +15,9 @@ MinGW
 > (4) Set the source folder to "c:\hoge".
 > (5) Create!
 
-2. 
+2. Copy reference files and check if it works.
+> Copy psgg-c-sample/reference/make.bat to c:\hoge
+> Copy psgg-c-sample/reference/test.c to c:\hoge
+> Double-click "make.bat" in c:\hoge then the batch shows "Hello" as result of compiling and running.
+
+
