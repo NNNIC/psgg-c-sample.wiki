@@ -28,7 +28,16 @@ MinGW
 >> ![i2](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/i2.png)
 
 4. Create a branch situation.
-> Create as below.
->> ![b1](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/b1.png)
-
+> (1) Create as below.
+>> <img src="https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/b1.png" width="100%" />
+> (2) Open "implement source" and input code below.
+>> <pre>
+static void set_yes_or_no()
+{
+	srand((unsigned)time(NULL));
+	int r = rand();
+	printf("rand = %d\n",r );
+	m_bYesNo = ((r % 2) == 0);
+}
+</pre>
 
