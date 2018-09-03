@@ -2,9 +2,9 @@ Welcome to the psgg-c-sample wiki!
 
 # Environment
 
-Windows10
-SYN-G-GEN
-MinGW
+- Windows10
+- SYN-G-GEN
+- MinGW
 
 # How to make "m0" sample
 
