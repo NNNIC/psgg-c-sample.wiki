@@ -3,7 +3,7 @@ Welcome to the psgg-c-sample wiki!
 # Environment
 
 - Windows10
-- SYN-G-GEN
+- [StateGo](https://statego.programanic.com/index-e.html)
 - MinGW
 
 # How to make "m0" sample
